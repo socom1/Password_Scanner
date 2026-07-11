@@ -1,4 +1,4 @@
-# Password Scanner by Rejus
+# Password Scanner
 
 Hey! 
 
